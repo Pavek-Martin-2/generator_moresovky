@@ -5,7 +5,22 @@ a tady jeste z taky pro jistotu z alternativniho odkazu,
 kdyzby to nahodou treba nejak casem zmizelo z vebu apod.
 https://sdilej.cz/32487514/dev-cpp-5.11-tdm-gcc-4.9.2-setup.rar
 
-
 tento odkaz by mel byt ted aktualni
 https://sdilej.cz/35469042/dev-cpp-5.11-tdm-gcc-4.9.2-setup.exe
+
+
+
+https://sdilej.cz/35740158/casoipis-chip-kurz-cpp-2001-2004.rar
+tady je kurz C++ kterej vychazal v casopisu Chip do srpna 2001
+a podarilo se me ho ziskat az do prosince 2004, 
+vychazel i v roce 2005 ale na archive.org rocnik 2005 
+CD-rom casopisu Chip neni, takze akorat tahhle
+ale i tak je toho dost a to podstatne je tam myslim vsechno
+
+spuste soubory(y) "cplusplus.htm"
+a pro priklady soubor(y) "downloads.htm" ktery jsou v
+adresari install
+v adresari "cpp" spuste jeden ze souboru "index"
+a adresar "cpp2" obsahuje ukazky zdrojovejch kodu
+
  
